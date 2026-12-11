@@ -1,1 +1,1 @@
-# hospital-dashboard
+This hospital data analysis dashboard was developed using Microsoft Power BI as an extension of a class project completed during my Data Analysis training at Ifexa Academy. I continued working on the project to explore hospital performance indicators, including revenue, patient encounters, average length of stay, patient satisfaction and insurance-provider distribution.
